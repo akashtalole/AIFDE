@@ -72,6 +72,15 @@ nav:
       - role/index.md
       - What an AI FDE Does: role/what-is-an-fde.md
       - Competency Model: role/competency-model.md
+  - Career Path:
+      - career/index.md
+      - Market & Demand: career/market.md
+      - Levels & Progression: career/levels.md
+      - Compensation: career/compensation.md
+      - Entry Routes: career/entry-routes.md
+      - Employer Types: career/employers.md
+      - Multi-Year Roadmap: career/roadmap.md
+      - Beyond FDE: career/exits.md
   - Research:
       - research/index.md
       - Anthropic Claude FDE Path: research/anthropic-fde-path.md

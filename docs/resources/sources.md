@@ -62,6 +62,27 @@ Research conducted **December 3, 2026**. Primary (vendor) sources are listed fir
 - [DataCamp: what is a forward deployed engineer](https://www.datacamp.com/blog/what-is-forward-deployed-engineer)
 - [Wikipedia: Forward Deployed Engineer](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer)
 
+## Career
+
+- [Fortune: FDEs, a fast-growing six-figure job](https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/)
+- [Digit: FDE hiring grew 1,000% globally; 60% of Indian firms plan to hire](https://www.digit.in/features/general/fde-hiring-grew-1000-globally-60-of-indian-firms-now-plan-to-hire.html)
+- [Deccan Chronicle: FDE demand jumps 19-fold in India](https://www.deccanchronicle.com/amp/nation/in-other-news/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-1995773)
+- [Scaler: FDE jobs grew 1,165%, what it means](https://www.scaler.com/topics/forward-deployed-engineer-jobs-grew-1165-percent/)
+- [Paraform: FDE demand quadrupled](https://www.paraform.com/insights/forward-deployed-engineer-demand-quadrupled)
+- [LinkUp: AI job data](https://www.linkup.com/insights/blog/inside-the-ai-revolution-linkup-job-data-shows-steady-hiring)
+- [KDnuggets: hottest new career, or consulting with a better title?](https://kdnuggets.com/forward-deployed-engineer-ais-hottest-new-career-or-consulting-with-a-better-title)
+- [LeadDev: the rise of the forward deployed engineer](https://leaddev.com/hiring/the-rise-of-the-forward-deployed-engineer)
+- [Pragmatic Engineer: forward deployed engineers](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers)
+- [fdepulse: FDE levels & career progression](https://fdepulse.com/career/forward-deployed-engineer-levels/)
+- [fde.academy: what comes after FDE](https://fde.academy/blog/forward-deployed-engineer-career-after-fde)
+- [Teal: FDE career insights](https://www.tealhq.com/career-paths/forward-deployed-engineer)
+- [Aced (Exponent): FDE salary by company](https://www.aced.io/jobs/fde/salary)
+- [Perspective: 2026 FDE compensation report](https://getperspective.ai/blog/2026-forward-deployed-engineering-compensation-report-1200-fdes)
+- [Valletta: FDE salary, 2026 bands](https://vallettasoftware.com/blog/post/forward-deployed-engineer-salary)
+- [Scaler: SWE → FDE transition](https://www.scaler.com/topics/how-to-transition-from-software-engineer-to-forward-deployed-engineeer/)
+- [Scaler: Solutions Engineer → FDE in 60 days](https://www.scaler.com/topics/solution-engineer-to-forward-deployed-engineer/)
+- [Salesforce Ben: why Salesforce architects are becoming FDEs](https://www.salesforceben.com/why-are-salesforce-architects-becoming-forward-deployed-engineers/)
+
 ## Partnership context
 
 - [Anthropic & AWS: Claude on AWS AI Factories](https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories)

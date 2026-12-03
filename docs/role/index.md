@@ -12,3 +12,5 @@ The model comes from Palantir. In 2025–2026 it was adopted by the frontier lab
 
 - [What an AI FDE does](what-is-an-fde.md): responsibilities, a week in the life, and how the role differs from SE, SA and ML engineer.
 - [Competency model](competency-model.md): the eight competencies this plan trains, with a self-assessment rubric.
+
+For levels, compensation and long-term progression, see [Career Path](../career/index.md).

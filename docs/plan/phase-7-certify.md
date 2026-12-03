@@ -30,6 +30,8 @@
 
 ## After week 24
 
+For the long-term view (levels, promotion, employer choice, exits), see the [Career Path](../career/index.md) and the [multi-year roadmap](../career/roadmap.md).
+
 | Track | Next step |
 |---|---|
 | AWS | GenAI Developer – Pro → **FDE Advanced** (all three pathways) |
