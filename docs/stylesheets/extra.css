@@ -1,0 +1,2 @@
+.md-typeset table:not([class]) { font-size: 0.72rem; }
+.md-typeset .phase-card { border-left: 4px solid var(--md-primary-fg-color); padding-left: .8rem; }
