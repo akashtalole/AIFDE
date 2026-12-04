@@ -35,6 +35,7 @@ This plan combines both programs, then fills their gaps with hands-on builds, a 
 4. Use the [Delivery Playbook](delivery/index.md) and [templates](delivery/templates.md) on every project, including practice ones.
 5. Track progress in the [tracker](plan/tracker.md).
 6. Plan beyond the first role with the [Career Path](career/index.md): levels, compensation, entry routes by background, employer types, a multi-year roadmap, and exit paths.
+7. Download the [Word report, PDF and slide deck](downloads/index.md).
 
 !!! warning "About the sources"
     Research was done in December 2026. Much of the course detail comes from third-party reviews and summaries, because the partner academies are gated. Facts that sources disagree on are flagged inline. Check course titles, durations, exam weights and credential rules on the official pages before relying on them. See [Sources](resources/sources.md).

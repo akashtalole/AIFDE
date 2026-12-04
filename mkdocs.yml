@@ -106,6 +106,7 @@ nav:
       - portfolio/index.md
   - Interview Prep:
       - interview/index.md
+  - Downloads: downloads/index.md
   - Resources:
       - Sources: resources/sources.md
       - Glossary: resources/glossary.md
