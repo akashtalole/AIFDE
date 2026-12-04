@@ -1,0 +1,117 @@
+site_name: AI FDE Plan
+site_description: A research-backed plan for becoming an AI Forward Deployed Engineer, built from Anthropic's Claude FDE path and AWS's FDE pathways.
+site_url: https://akashtalole.github.io/AIFDE/
+repo_url: https://github.com/akashtalole/AIFDE
+repo_name: akashtalole/AIFDE
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+
+nav:
+  - Home: index.md
+  - The Role:
+      - role/index.md
+      - What an AI FDE Does: role/what-is-an-fde.md
+      - Competency Model: role/competency-model.md
+  - Career Path:
+      - career/index.md
+      - Market & Demand: career/market.md
+      - Levels & Progression: career/levels.md
+      - Compensation: career/compensation.md
+      - Entry Routes: career/entry-routes.md
+      - Employer Types: career/employers.md
+      - Multi-Year Roadmap: career/roadmap.md
+      - Beyond FDE: career/exits.md
+  - Lead Track:
+      - lead-track/index.md
+      - FDE Skills Matrix: lead-track/skills-matrix.md
+      - 16-Week Syllabus: lead-track/syllabus.md
+      - Positioning & First 90 Days: lead-track/first-90-days.md
+  - Research:
+      - research/index.md
+      - Anthropic Claude FDE Path: research/anthropic-fde-path.md
+      - AWS FDE Pathways: research/aws-fde-pathways.md
+      - Certifications & Credentials: research/certifications.md
+      - Anthropic vs AWS Mapping: research/comparison.md
+  - 24-Week Plan:
+      - plan/index.md
+      - "Phase 0: Baseline (Week 0)": plan/phase-0-baseline.md
+      - "Phase 1: Foundations (Weeks 1-3)": plan/phase-1-foundations.md
+      - "Phase 2: Builder Toolkit (Weeks 4-7)": plan/phase-2-builder.md
+      - "Phase 3: Ground (Weeks 8-11)": plan/phase-3-ground.md
+      - "Phase 4: Orchestrate (Weeks 12-15)": plan/phase-4-orchestrate.md
+      - "Phase 5: Prove (Weeks 16-19)": plan/phase-5-prove.md
+      - "Phase 6: Deliver (Weeks 20-22)": plan/phase-6-deliver.md
+      - "Phase 7: Certify & Interview (Weeks 23-24)": plan/phase-7-certify.md
+      - Progress Tracker: plan/tracker.md
+  - Delivery Playbook:
+      - delivery/index.md
+      - Engagement Lifecycle: delivery/lifecycle.md
+      - Templates: delivery/templates.md
+  - Portfolio:
+      - portfolio/index.md
+  - Interview Prep:
+      - interview/index.md
+  - Downloads: downloads/index.md
+  - Resources:
+      - Sources: resources/sources.md
+      - Glossary: resources/glossary.md
