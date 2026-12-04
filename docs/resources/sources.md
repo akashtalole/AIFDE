@@ -83,6 +83,17 @@ Research conducted **December 3, 2026**. Primary (vendor) sources are listed fir
 - [Scaler: Solutions Engineer → FDE in 60 days](https://www.scaler.com/topics/solution-engineer-to-forward-deployed-engineer/)
 - [Salesforce Ben: why Salesforce architects are becoming FDEs](https://www.salesforceben.com/why-are-salesforce-architects-becoming-forward-deployed-engineers/)
 
+## Lead FDE roles
+
+- [Lockheed Martin: Forward Deployed Engineer Lead](https://www.lockheedmartinjobs.com/job/fort-worth/forward-deployed-engineer-lead-mid-career-level-4/694/95855965824)
+- [EPAM: Lead Forward Deployed Engineer](https://freehire.me/jobs/lead-forward-deployed-engineer-epam-systems-qy3mgucu)
+- [Prologis: Lead Forward Deployed Engineer](https://freehire.me/jobs/lead-forward-deployed-engineer-prologis-cnqvslwp)
+- [Boeing: Lead Forward Deployed Engineer](https://zapply.jobs/jobs/110fd620-d03f-4551-9a19-47f6096729bf/)
+- [Eliza: Lead Forward Deployed Engineer](https://zapply.jobs/jobs/6d135fb2-8a76-4f60-9880-b50deffb4e1b/)
+- [FDE role & responsibilities: 185 live postings analyzed](https://meethayat.com/blog/forward-deployed-engineer-role-responsibilities-2026-10-02)
+- [Dexity: FDE jobs data 2026](https://dexity.com/intel/fde-jobs-data-2026)
+- [fde.academy: how to hire FDEs](https://fde.academy/blog/hire-forward-deployed-engineers)
+
 ## Partnership context
 
 - [Anthropic & AWS: Claude on AWS AI Factories](https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories)

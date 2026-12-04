@@ -81,6 +81,11 @@ nav:
       - Employer Types: career/employers.md
       - Multi-Year Roadmap: career/roadmap.md
       - Beyond FDE: career/exits.md
+  - Lead Track:
+      - lead-track/index.md
+      - FDE Skills Matrix: lead-track/skills-matrix.md
+      - 16-Week Syllabus: lead-track/syllabus.md
+      - Positioning & First 90 Days: lead-track/first-90-days.md
   - Research:
       - research/index.md
       - Anthropic Claude FDE Path: research/anthropic-fde-path.md

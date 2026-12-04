@@ -15,6 +15,10 @@ Each route below lists your **head start**, your **gap**, and **how to adjust th
 | Platform architect (Salesforce, ServiceNow…) | Enterprise systems, workflow design | LLM engineering, general-purpose code | Phases 1–2, 4 | 5–7 months |
 | New grad | Speed, fresh skills | Credibility, customer exposure | Full plan + public portfolio | 6–9 months, targeting selective programs |
 
+## From lead AI engineer
+
+You already have the build skills. Your gaps are discovery, business acumen, engagement management, adoption, and leading across concurrent customer engagements. Follow the dedicated **[Lead AI Engineer → Lead FDE track](../lead-track/index.md)**: a 16-week syllabus aimed directly at Lead FDE roles, with a [complete FDE skills matrix](../lead-track/skills-matrix.md).
+
 ## From software engineer
 
 - **Head start:** you can ship. Coding rounds will feel familiar.
