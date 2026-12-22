@@ -94,6 +94,17 @@ Research conducted **December 3, 2026**. Primary (vendor) sources are listed fir
 - [Dexity: FDE jobs data 2026](https://dexity.com/intel/fde-jobs-data-2026)
 - [fde.academy: how to hire FDEs](https://fde.academy/blog/hire-forward-deployed-engineers)
 
+## Advanced use cases & challenges
+
+- [OWASP Top 10 for Agentic Applications (Dec 2025)](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/)
+- [NIST presentation: agentic AI emerging threats, mitigations and challenges (2026)](https://csrc.nist.gov/csrc/media/presentations/2026/agentic-ai-emerging-threats%2C-mitigations%2C-and-cha/1.3-agentic_ai-sotiropoulos.pdf)
+- [Palo Alto Networks: OWASP Top 10 for Agentic Applications, how to prepare](https://www.paloaltonetworks.com/blog/?p=349925)
+- [VentureBeat: the agentic reckoning, a runtime problem not a model problem](https://venturebeat.com/resources/the-agentic-reckoning-enterprise-ai-organizations-have-a-runtime-problem-not-a-model-problem)
+- [Forrester: the state of agentic AI in 2026](https://forrester.com/blogs/the-state-of-agentic-ai-in-2026-companies-are-chasing-few-are-catching)
+- [CIO.com: why most agentic AI projects stall before production](https://www.cio.com/article/4132031/why-most-agentic-ai-projects-stall-before-production.html)
+- [HackerNoon: why the gap between demo and deployment keeps widening](https://hackernoon.com/ai-agents-why-the-gap-between-demo-and-deployment-keeps-widening)
+- [World Economic Forum: why corporate AI agents fail at scale](https://weforum.org/stories/artificial-intelligence/ai-agents-at-scale-why-corporate-programs-fail)
+
 ## Partnership context
 
 - [Anthropic & AWS: Claude on AWS AI Factories](https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories)

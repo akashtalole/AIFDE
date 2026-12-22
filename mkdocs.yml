@@ -86,6 +86,12 @@ nav:
       - FDE Skills Matrix: lead-track/skills-matrix.md
       - 16-Week Syllabus: lead-track/syllabus.md
       - Positioning & First 90 Days: lead-track/first-90-days.md
+  - Advanced:
+      - advanced/index.md
+      - Advanced Use Cases: advanced/use-cases.md
+      - Technical Challenges: advanced/technical-challenges.md
+      - Engagement Challenges: advanced/engagement-challenges.md
+      - Challenge Labs: advanced/challenge-labs.md
   - Research:
       - research/index.md
       - Anthropic Claude FDE Path: research/anthropic-fde-path.md
